@@ -4,3 +4,17 @@
 
 **Topics**
 * Next steps for the project
+
+### What’s next for Edge
+* Public documentation on the GH wiki of what hardware to purchase, how to wire it up properly for development, and links to the [Getting Started with Rust on a RPi Pico](https://reltech.substack.com/p/getting-started-with-rust-on-a-raspberry) article series
+* Working towards the ESP32 being able to connect to a wifi network and transfer HTTP data (a simple GET?) in Rust
+* Community design of an API and move the Wifi functionality into a Crate
+  * Use traits
+  * TDD process for testing the API interface
+  * Mature API design and implementation practice
+* Implementation of a Rust crate for the ESP32 wifi driver
+* Set up automatic test runs in a CI pipeline on GitHub
+  * These should run with each new commit pushed by anyone to the repo
+  * These should block merging if the tests don’t pass
+* Incorporate the crate into the edge-rs codebase
+* Write a newsletter article series on the work that we’re doing which will help clarify our thinking and get the word out about our project and how others can get involved and/or use our crate
