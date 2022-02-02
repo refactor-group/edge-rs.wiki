@@ -1,4 +1,4 @@
-# Edge Project Meeting Notes
+This is a running log of our weekly community meeting conversations, currently held every Thursday evening at 7 PM US CST. The latest meeting notes should always be listed first (reverse chronological order).
 
 ## February 3, 2022
 
