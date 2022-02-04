@@ -11,7 +11,7 @@ This is a running log of our weekly community meeting conversations, currently h
 * Community design of an API and move the Wifi functionality into a Crate
   * Use traits
   * TDD process for testing the API interface
-  * Mature API design and implementation practice
+  * Mature API design and implementation practice ([a decent example to emulate](https://jitter.company/blog/2020/02/14/adxl355-embedded-hal-driver-crate/))
 * Implementation of a Rust crate for the ESP32 wifi driver
 * Set up automatic test runs in a CI pipeline on GitHub
   * These should run with each new commit pushed by anyone to the repo
