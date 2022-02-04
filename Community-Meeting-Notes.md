@@ -7,7 +7,7 @@ This is a running log of our weekly community meeting conversations, currently h
 
 ### What’s next for Edge
 * Public documentation on the GH wiki of what hardware to purchase, how to wire it up properly for development, and links to the [Getting Started with Rust on a RPi Pico](https://reltech.substack.com/p/getting-started-with-rust-on-a-raspberry) article series
-* Working towards the ESP32 being able to connect to a wifi network and transfer HTTP data (a simple GET?) in Rust
+* [Caleb, Borys, Jim] Working towards the ESP32 being able to connect to a wifi network and transfer HTTP data (a simple POST?) in Rust
 * Community design of an API and move the Wifi functionality into a Crate
   * Use traits
   * TDD process for testing the API interface
