@@ -5,7 +5,7 @@ This is a running log of our weekly community meeting conversations, currently h
 **Topics**
  * [Finishing off Edge / ESP32 PoC](https://github.com/Jim-Hodapp-Coaching/esp32-pico-wifi/issues/8) + next steps
  * What would it mean to communally design an [ESP32 WiFi API and Rust Crate](https://github.com/Jim-Hodapp-Coaching/edge-rs/issues/1)?
- * Discuss new concept of picking a current single growth focus (e.g. what are high quality PR reviews?)
+ * Discuss new concept of picking a current singular growth focus for the community (e.g. what are high quality PR reviews?)
 
 ***
 
