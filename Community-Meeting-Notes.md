@@ -1,5 +1,28 @@
 This is a running log of our weekly community meeting conversations, currently held every Thursday evening at 7 PM US CST. The latest meeting notes should always be listed first (reverse chronological order).
 
+## February 24, 2022
+
+**Topics**
+ * [Finishing off Edge / ESP32 PoC](https://github.com/Jim-Hodapp-Coaching/esp32-pico-wifi/issues/8) next steps
+ * Designing an [ESP32 WiFi API and Rust Crate](https://github.com/Jim-Hodapp-Coaching/edge-rs/issues/1)
+ * Discuss new concept of picking a current single growth focus (e.g. what are high quality PR reviews?)
+
+***
+
+## February 17, 2022
+
+**Topics**
+ * Off for this week
+
+***
+
+## February 10, 2022
+
+**Topics**
+ * ESP32 WiFi PoC project work session
+
+***
+
 ## February 3, 2022
 
 **Topics**
