@@ -1,5 +1,10 @@
 This is a running log of our weekly community meeting conversations, currently held every Thursday evening at 7 PM US CST. The latest meeting notes should always be listed first (reverse chronological order).
 
+## March 10, 2022
+
+**Topics**
+ * Latest status on PoC completion
+
 ## February 24, 2022
 
 **Topics**
