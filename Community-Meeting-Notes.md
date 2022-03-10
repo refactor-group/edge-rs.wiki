@@ -1,3 +1,7 @@
+**Note:** these notes are deprecated and [have been moved here](https://github.com/Jim-Hodapp-Coaching/.github/blob/main/profile/meeting_notes.md)
+
+***
+
 This is a running log of our weekly community meeting conversations, currently held every Thursday evening at 7 PM US CST. The latest meeting notes should always be listed first (reverse chronological order).
 
 ## March 10, 2022
